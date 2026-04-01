@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+data/raw/
+data/raw/*
+!data/raw/.gitkeep
+venv/
+.ipynb_checkpoints/
+*.log
+.DS_Store
+.vscode/
+.idea/
+*.pkl
+models/*.pkl
+figures/*
+reports/*
+!figures/.gitkeep
+!reports/.gitkeep
